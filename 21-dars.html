@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html style="background-color: green;">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>\
+    <style>
+        body {
+            margin: 0px !important;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .yol {
+            height: 1800px;
+            width: 900px;
+            background-color: black;
+            margin-left: 200px;
+            position: absolute;
+            margin-top: -20px;
+        }
+
+        .oq {
+            height: 150px;
+            width: 30px;
+            background-color: white;
+            margin-left: 650px;
+            position: absolute;
+            margin-top: -150px;
+            animation: oq1 10s infinite linear;
+
+
+        }
+
+        .oq2 {
+            height: 150px;
+            width: 30px;
+            background-color: white;
+            margin-left: 650px;
+            position: absolute;
+            animation: oq1 10s 2s infinite linear;
+            margin-top: -150px;
+        }
+
+        .oq3 {
+            height: 150px;
+            width: 30px;
+            background-color: white;
+            margin-left: 650px;
+            position: absolute;
+            animation: oq1 10s 4s infinite linear;
+            margin-top: -150px;
+        }
+
+        .oq4 {
+            height: 150px;
+            width: 30px;
+            background-color: white;
+            margin-left: 650px;
+            position: absolute;
+            animation: oq1 10s 6s infinite linear;
+            margin-top: -150px;
+        }
+
+        .oq5 {
+            height: 150px;
+            width: 30px;
+            background-color: white;
+            margin-left: 650px;
+            position: absolute;
+            animation: oq1 10s 8s infinite linear;
+            margin-top: -150px;
+        }
+
+        @keyframes oq1 {
+            100% {
+                margin-top: 1300px;
+            }
+        }
+
+        .mashina {
+            height: 200px;
+            width: 200px;
+            background-color: rgb(37, 46, 43);
+            margin-left: 350px;
+            animation-name: obsh1;
+            animation-duration: 6s;
+            position: absolute;
+            animation-iteration-count: infinite;
+            border-radius: 100px;
+            margin-top: -200px;
+            animation-timing-function: linear;
+          
+        }
+
+        @keyframes obsh1 {
+            100% {
+                margin-top: 1300px;
+                transform: rotate(36000deg);
+            }
+        }
+
+        .mashina2 {
+            height: 200px;
+            width: 200px;
+            background-color: rgb(54, 54, 44);
+            margin-left: 800px;
+            animation-name: obsh1;
+            animation-duration: 3s;
+            position: absolute;
+            animation-iteration-count: infinite;
+            border-radius: 100px;
+            margin-top: -200px;
+            animation-delay: 2s;
+            animation-timing-function: linear;
+           
+        }
+        .mashina5 {
+            height: 200px;
+            width: 100px;
+            background-color: blue;
+            margin-top: 470px;
+            margin-left: 617px;
+            position: absolute;
+            border-radius: 100px;
+            transition: 1s;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="yol"></div>
+    <div class="oq"></div>
+    <div class="mashina"></div>
+    <div class="oq2"></div>
+    <div class="oq3"></div>
+    <div class="oq4"></div>
+    <div class="oq5"></div>
+    <div class="mashina2"></div>
+    <div class="mashina3"></div>
+    <div class="mashina4"></div>
+    <div class="mashina5"></div>
+</body>
+<script>
+    document.onkeydown = function (even) {
+        let kochish = 350
+        if (event.key == 'ArrowLeft') {
+            let car = document.getElementsByClassName('mashina5')[0]
+            car.style.marginLeft = '350px'
+        }
+        if (event.key == "ArrowRight") {
+            let car = document.getElementsByClassName('mashina5')[0]
+            car.style.marginLeft = '850px'
+
+        }
+
+        if (event.key == "ArrowDown") {
+            let car = document.getElementsByClassName('mashina5')[0]
+            car.style.marginTop = '850px'
+
+        }
+        if (event.key == "ArrowUp") {
+            let car = document.getElementsByClassName('mashina5')[0]
+            car.style.marginTop = '-80px'
+    }
+
+    }
+
+</script>
+
+</html>
